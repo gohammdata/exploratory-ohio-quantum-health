@@ -1,6 +1,6 @@
-# Ohio Quantum Health
+# Exploratory Ohio Quantum Health
 
-A hybrid quantum-classical research system for forecasting infectious-disease outbreaks from Ohio wastewater surveillance data. It uses classical time-series feature engineering and a Qiskit fidelity kernel, with adapters for exact local simulation and IBM Quantum hardware.
+A test out of a hybrid quantum-classical research system for forecasting infectious-disease outbreaks from Ohio wastewater surveillance data. It uses classical time-series feature engineering and a Qiskit fidelity kernel, with adapters for exact local simulation and IBM Quantum hardware.
 
 > This project is a decision-support research prototype. It must not be used as the sole basis for a public-health intervention or individual medical decision.
 
