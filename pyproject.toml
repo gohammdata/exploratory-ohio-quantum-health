@@ -1,0 +1,50 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ohio-quantum-health"
+version = "0.1.0"
+description = "Hybrid quantum-classical outbreak forecasting from Ohio wastewater surveillance data"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Ohio Quantum Health contributors" }]
+dependencies = [
+  "qiskit~=2.6.3",
+]
+
+[project.optional-dependencies]
+ibm = ["qiskit-ibm-runtime~=0.52.0"]
+dev = [
+  "mypy>=1.15",
+  "pytest>=8.3",
+  "ruff>=0.11",
+]
+
+[project.scripts]
+ohio-quantum-health = "ohio_quantum_health.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ohio_quantum_health"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+packages = ["ohio_quantum_health"]
+
+[[tool.mypy.overrides]]
+module = ["qiskit.*", "qiskit_ibm_runtime.*"]
+ignore_missing_imports = true
+

@@ -1,0 +1,16 @@
+[forecast]
+horizon_days = 14
+outbreak_growth_threshold = 0.50
+minimum_history_points = 4
+
+[quantum]
+feature_dimensions = 6
+feature_map_repetitions = 2
+shots = 4096
+maximum_hardware_training_samples = 24
+
+[risk]
+watch_threshold = 0.40
+warning_threshold = 0.65
+critical_threshold = 0.85
+
